@@ -1,0 +1,6 @@
+{
+  "name": "ASCII Studio",
+  "description": "Convert images into crisp monochrome ASCII art directly in your browser with real-time controls, procedural gallery, and multi-format export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
